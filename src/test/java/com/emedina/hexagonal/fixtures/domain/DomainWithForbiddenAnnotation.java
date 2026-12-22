@@ -1,6 +1,6 @@
 package com.emedina.hexagonal.fixtures.domain;
 
-import com.emedina.sharedkernel.application.annotation.UseCase;
+import com.emedina.architecturekernel.application.annotation.UseCase;
 
 /**
  * A domain class with a forbidden @UseCase annotation.

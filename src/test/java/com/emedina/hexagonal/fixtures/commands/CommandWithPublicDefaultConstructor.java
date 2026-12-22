@@ -1,6 +1,6 @@
 package com.emedina.hexagonal.fixtures.commands;
 
-import com.emedina.sharedkernel.command.Command;
+import com.emedina.architecturekernel.command.Command;
 import io.vavr.control.Validation;
 
 /**

@@ -1,19 +1,19 @@
 package com.emedina.hexagonal.adapters;
 
-import static com.tngtech.archunit.lang.syntax.ArchRuleDefinition.noClasses;
-
+import com.emedina.architecturekernel.domain.repository.annotation.Repository;
+import com.emedina.hexagonal.config.HexagonalArchitectureProperties;
 import com.tngtech.archunit.base.DescribedPredicate;
 import com.tngtech.archunit.core.domain.JavaClass;
 import com.tngtech.archunit.core.domain.JavaClasses;
 import com.tngtech.archunit.junit.ArchTest;
 import com.tngtech.archunit.lang.ArchRule;
 import com.tngtech.archunit.library.freeze.FreezingArchRule;
-import com.emedina.hexagonal.config.HexagonalArchitectureProperties;
-import com.emedina.sharedkernel.domain.repository.annotation.Repository;
 import org.springframework.stereotype.Component;
 
 import java.util.List;
 import java.util.stream.Stream;
+
+import static com.tngtech.archunit.lang.syntax.ArchRuleDefinition.noClasses;
 
 /**
  * Checker for Hexagonal Architecture rules on the Adapters module.

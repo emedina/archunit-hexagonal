@@ -1,6 +1,6 @@
 package com.emedina.hexagonal.fixtures.handlers;
 
-import com.emedina.sharedkernel.application.annotation.UseCase;
+import com.emedina.architecturekernel.application.annotation.UseCase;
 
 /**
  * A sample UseCase interface for testing handler naming conventions.

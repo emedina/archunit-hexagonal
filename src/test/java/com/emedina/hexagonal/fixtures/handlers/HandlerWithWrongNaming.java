@@ -1,6 +1,6 @@
 package com.emedina.hexagonal.fixtures.handlers;
 
-import com.emedina.sharedkernel.application.annotation.ApplicationService;
+import com.emedina.architecturekernel.application.annotation.ApplicationService;
 
 /**
  * A handler with wrong naming convention.

@@ -11,7 +11,7 @@ hexagonal:
         - lombok..
         - io.vavr..
         - org.apache.commons..
-        - com.emedina.sharedkernel..
+        - com.emedina.architecturekernel..
     domain:
       fqdns:
         - com.emedina.hexagonal.ref.app.domain..
@@ -22,7 +22,7 @@ hexagonal:
         - lombok..
         - io.vavr..
         - org.apache.commons..
-        - com.emedina.sharedkernel..
+        - com.emedina.architecturekernel..
         - com.emedina.hexagonal.ref.app.shared..
     output-ports:
       fqdns:
@@ -34,7 +34,7 @@ hexagonal:
         - lombok..
         - io.vavr..
         - org.apache.commons..
-        - com.emedina.sharedkernel..
+        - com.emedina.architecturekernel..
         - com.emedina.hexagonal.ref.app.shared..
     input-ports:
       fqdns:
@@ -46,7 +46,7 @@ hexagonal:
         - lombok..
         - io.vavr..
         - org.apache.commons..
-        - com.emedina.sharedkernel..
+        - com.emedina.architecturekernel..
         - com.emedina.hexagonal.ref.app.shared..
         - com.emedina.hexagonal.ref.app.application.command..
         - com.emedina.hexagonal.ref.app.application.query..
@@ -60,7 +60,7 @@ hexagonal:
         - lombok..
         - io.vavr..
         - org.apache.commons..
-        - com.emedina.sharedkernel..
+        - com.emedina.architecturekernel..
         - com.emedina.hexagonal.ref.app.shared..
     query:
       fqdns:
@@ -72,7 +72,7 @@ hexagonal:
         - lombok..
         - io.vavr..
         - org.apache.commons..
-        - com.emedina.sharedkernel..
+        - com.emedina.architecturekernel..
         - com.emedina.hexagonal.ref.app.shared..
     handler:
       fqdns:
@@ -85,7 +85,7 @@ hexagonal:
         - io.vavr..
         - org.apache.commons..
         - org.mapstruct..
-        - com.emedina.sharedkernel..
+        - com.emedina.architecturekernel..
         - com.emedina.hexagonal.ref.app.shared..
         - com.emedina.hexagonal.ref.app.domain..
         - com.emedina.hexagonal.ref.app.application.ports.out..

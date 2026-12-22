@@ -1,7 +1,7 @@
 # 🔷 ArchUnit Hexagonal
 
 ![License](https://img.shields.io/badge/License-MIT-blue.svg)
-![Java Version](https://img.shields.io/badge/Java-25-blue)
+![Java Version](https://img.shields.io/badge/Java-27-blue)
 
 A specialized testing library for enforcing Hexagonal Architecture (Ports and Adapters) patterns in Java applications using ArchUnit, ensuring clean separation of concerns and architectural compliance.
 
@@ -55,7 +55,7 @@ Add the project as a dependency to your `pom.xml`:
 <dependency>
     <groupId>io.github.emedina</groupId>
     <artifactId>archunit-hexagonal</artifactId>
-    <version>1.0.0</version>
+    <version>1.1.0</version>
     <scope>test</scope>
 </dependency>
 ```
@@ -175,7 +175,7 @@ Each component also supports `allowed-libraries` to specify which external depen
 
 ## 🔧 Build Requirements
 
-- **Java 25+**
+- **Java 27+**
 - **Maven 3.9+**
 - **Spring Boot 4.0.1+**
 

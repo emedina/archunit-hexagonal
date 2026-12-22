@@ -1,20 +1,19 @@
 package com.emedina.hexagonal.application.ports.in;
 
-import static com.tngtech.archunit.lang.syntax.ArchRuleDefinition.classes;
-import static org.assertj.core.api.Assertions.assertThatCode;
-import static org.assertj.core.api.Assertions.assertThatThrownBy;
-
+import com.emedina.architecturekernel.command.Command;
+import com.emedina.architecturekernel.query.Query;
 import com.emedina.hexagonal.fixtures.inputports.ValidCommandUseCase;
 import com.emedina.hexagonal.fixtures.inputports.ValidQueryUseCase;
-import com.emedina.sharedkernel.command.Command;
-import com.emedina.sharedkernel.query.Query;
 import com.tngtech.archunit.core.domain.JavaClasses;
 import com.tngtech.archunit.core.importer.ClassFileImporter;
 import com.tngtech.archunit.lang.ArchRule;
-
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Nested;
 import org.junit.jupiter.api.Test;
+
+import static com.tngtech.archunit.lang.syntax.ArchRuleDefinition.classes;
+import static org.assertj.core.api.Assertions.assertThatCode;
+import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
 /**
  * Unit tests for {@link InputPortChecker} helper methods.

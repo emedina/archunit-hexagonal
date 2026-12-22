@@ -1,6 +1,6 @@
 package com.emedina.hexagonal.fixtures.adapters;
 
-import com.emedina.sharedkernel.domain.repository.annotation.Repository;
+import com.emedina.architecturekernel.domain.repository.annotation.Repository;
 
 /**
  * A repository interface annotated with @Repository.

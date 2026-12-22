@@ -1,6 +1,6 @@
 package com.emedina.hexagonal.fixtures.domain;
 
-import com.emedina.sharedkernel.domain.model.annotation.ValueObject;
+import com.emedina.architecturekernel.domain.model.annotation.ValueObject;
 
 /**
  * A domain class with an allowed @ValueObject annotation.

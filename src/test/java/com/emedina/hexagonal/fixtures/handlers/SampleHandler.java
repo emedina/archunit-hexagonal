@@ -1,6 +1,6 @@
 package com.emedina.hexagonal.fixtures.handlers;
 
-import com.emedina.sharedkernel.application.annotation.ApplicationService;
+import com.emedina.architecturekernel.application.annotation.ApplicationService;
 
 /**
  * A valid handler that implements a @UseCase interface with correct naming.

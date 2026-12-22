@@ -1,6 +1,6 @@
 package com.emedina.hexagonal.fixtures.inputports;
 
-import com.emedina.sharedkernel.query.Query;
+import com.emedina.architecturekernel.query.Query;
 
 /**
  * A sample query for testing input port generic type validation.

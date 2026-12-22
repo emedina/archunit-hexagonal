@@ -1,6 +1,6 @@
 package com.emedina.hexagonal.fixtures.domain;
 
-import com.emedina.sharedkernel.domain.repository.annotation.Repository;
+import com.emedina.architecturekernel.domain.repository.annotation.Repository;
 
 /**
  * A domain class with an allowed @Repository annotation.

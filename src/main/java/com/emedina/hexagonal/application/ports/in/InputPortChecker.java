@@ -1,8 +1,19 @@
 package com.emedina.hexagonal.application.ports.in;
 
-import static com.tngtech.archunit.lang.syntax.ArchRuleDefinition.classes;
-import static com.tngtech.archunit.lang.syntax.ArchRuleDefinition.noClasses;
-
+import com.emedina.architecturekernel.application.annotation.Adapter;
+import com.emedina.architecturekernel.application.annotation.ApplicationService;
+import com.emedina.architecturekernel.application.annotation.OutputPort;
+import com.emedina.architecturekernel.application.annotation.UseCase;
+import com.emedina.architecturekernel.command.Command;
+import com.emedina.architecturekernel.command.core.CommandHandler;
+import com.emedina.architecturekernel.domain.factory.annotation.Factory;
+import com.emedina.architecturekernel.domain.identity.annotation.Identity;
+import com.emedina.architecturekernel.domain.model.annotation.ValueObject;
+import com.emedina.architecturekernel.domain.repository.annotation.Repository;
+import com.emedina.architecturekernel.domain.service.annotation.DomainService;
+import com.emedina.architecturekernel.query.Query;
+import com.emedina.architecturekernel.query.core.QueryHandler;
+import com.emedina.hexagonal.config.HexagonalArchitectureProperties;
 import com.tngtech.archunit.core.domain.JavaClass;
 import com.tngtech.archunit.core.domain.JavaClasses;
 import com.tngtech.archunit.core.domain.JavaParameterizedType;
@@ -12,24 +23,13 @@ import com.tngtech.archunit.lang.ArchRule;
 import com.tngtech.archunit.lang.ConditionEvents;
 import com.tngtech.archunit.lang.SimpleConditionEvent;
 import com.tngtech.archunit.library.freeze.FreezingArchRule;
-import com.emedina.hexagonal.config.HexagonalArchitectureProperties;
-import com.emedina.sharedkernel.application.annotation.Adapter;
-import com.emedina.sharedkernel.application.annotation.ApplicationService;
-import com.emedina.sharedkernel.application.annotation.OutputPort;
-import com.emedina.sharedkernel.application.annotation.UseCase;
-import com.emedina.sharedkernel.command.Command;
-import com.emedina.sharedkernel.command.core.CommandHandler;
-import com.emedina.sharedkernel.domain.factory.annotation.Factory;
-import com.emedina.sharedkernel.domain.identity.annotation.Identity;
-import com.emedina.sharedkernel.domain.model.annotation.ValueObject;
-import com.emedina.sharedkernel.domain.repository.annotation.Repository;
-import com.emedina.sharedkernel.domain.service.annotation.DomainService;
-import com.emedina.sharedkernel.query.Query;
-import com.emedina.sharedkernel.query.core.QueryHandler;
 
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
+
+import static com.tngtech.archunit.lang.syntax.ArchRuleDefinition.classes;
+import static com.tngtech.archunit.lang.syntax.ArchRuleDefinition.noClasses;
 
 /**
  * Checker for Hexagonal Architecture rules on the Input Ports.

@@ -1,6 +1,6 @@
 package com.emedina.hexagonal.fixtures.queries;
 
-import com.emedina.sharedkernel.query.Query;
+import com.emedina.architecturekernel.query.Query;
 
 /**
  * A query fixture that is missing the validateThenCreate method.
