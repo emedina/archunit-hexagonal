@@ -113,13 +113,13 @@ public class InputPortChecker {
         final ArchRule commandHandlerRule = classes()
             .that().resideInAnyPackage(inputPortsPackage.toArray(new String[0]))
             .and().areAssignableTo(CommandHandler.class)
-            .should(haveGenericTypeAssignableTo(Command.class, 1));
+            .should(haveGenericTypeAssignableTo(Command.class, 2));
 
         // Rule 7: QueryHandler specifics
         final ArchRule queryHandlerRule = classes()
             .that().resideInAnyPackage(inputPortsPackage.toArray(new String[0]))
             .and().areAssignableTo(QueryHandler.class)
-            .should(haveGenericTypeAssignableTo(Query.class, 2));
+            .should(haveGenericTypeAssignableTo(Query.class, 3));
 
         // Apply and freeze the rules
         FreezingArchRule.freeze(inputPortDependencyRule).check(javaClasses);

@@ -1,12 +1,12 @@
 package com.emedina.hexagonal.fixtures.commands;
 
 import com.emedina.architecturekernel.command.Command;
-import io.vavr.control.Validation;
+import io.vavr.control.Either;
 
 /**
  * A valid command fixture that follows all the rules:
  * - Implements Command interface
- * - Has a public static validateThenCreate method returning Validation<?, ValidCommand>
+ * - Has a public static validateThenCreate method returning Either<?, ValidCommand>
  * - Does not have a public default constructor
  */
 public class ValidCommand implements Command {
@@ -17,11 +17,11 @@ public class ValidCommand implements Command {
         this.value = value;
     }
 
-    public static Validation<String, ValidCommand> validateThenCreate(final String value) {
+    public static Either<String, ValidCommand> validateThenCreate(final String value) {
         if (value == null || value.isBlank()) {
-            return Validation.invalid("Value cannot be null or blank");
+            return Either.left("Value cannot be null or blank");
         }
-        return Validation.valid(new ValidCommand(value));
+        return Either.right(new ValidCommand(value));
     }
 
     public String getValue() {

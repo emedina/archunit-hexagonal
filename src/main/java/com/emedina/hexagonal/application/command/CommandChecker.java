@@ -21,7 +21,7 @@ import com.tngtech.archunit.lang.ArchRule;
 import com.tngtech.archunit.lang.ConditionEvents;
 import com.tngtech.archunit.lang.SimpleConditionEvent;
 import com.tngtech.archunit.library.freeze.FreezingArchRule;
-import io.vavr.control.Validation;
+import io.vavr.control.Either;
 
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -114,7 +114,7 @@ public class CommandChecker {
 
     /**
      * Creates an ArchCondition that checks if a class has a valid validateThenCreate method.
-     * The method should be public, static, named "validateThenCreate", and return a Validation
+     * The method should be public, static, named "validateThenCreate", and return an Either
      * where the success type is the class itself.
      *
      * @return an ArchCondition that can be used in ArchUnit rules to check for the validateThenCreate method.
@@ -128,7 +128,8 @@ public class CommandChecker {
                         method.getName().equals("validateThenCreate") &&
                             method.getModifiers().contains(JavaModifier.PUBLIC) &&
                             method.getModifiers().contains(JavaModifier.STATIC) &&
-                            method.getRawReturnType().isAssignableTo(Validation.class) &&
+                            method.getRawReturnType().isAssignableTo(Either.class) &&
+                            method.getReturnType() instanceof JavaParameterizedType &&
                             ((JavaParameterizedType) method.getReturnType()).getActualTypeArguments().size() == 2 &&
                             ((JavaParameterizedType) method.getReturnType()).getActualTypeArguments().get(1).toErasure()
                                 .equals(item)

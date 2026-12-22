@@ -1,12 +1,12 @@
 package com.emedina.hexagonal.fixtures.queries;
 
 import com.emedina.architecturekernel.query.Query;
-import io.vavr.control.Validation;
+import io.vavr.control.Either;
 
 /**
  * A valid query fixture that follows all the rules:
  * - Implements Query interface
- * - Has a public static validateThenCreate method returning Validation<?, ValidQuery>
+ * - Has a public static validateThenCreate method returning Either<?, ValidQuery>
  * - Does not have a public default constructor
  */
 public class ValidQuery implements Query {
@@ -17,11 +17,11 @@ public class ValidQuery implements Query {
         this.id = id;
     }
 
-    public static Validation<String, ValidQuery> validateThenCreate(final String id) {
+    public static Either<String, ValidQuery> validateThenCreate(final String id) {
         if (id == null || id.isBlank()) {
-            return Validation.invalid("ID cannot be null or blank");
+            return Either.left("ID cannot be null or blank");
         }
-        return Validation.valid(new ValidQuery(id));
+        return Either.right(new ValidQuery(id));
     }
 
     public String getId() {
